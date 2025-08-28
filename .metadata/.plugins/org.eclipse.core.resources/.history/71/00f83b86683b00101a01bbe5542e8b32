@@ -1,0 +1,17 @@
+package com.loop;
+
+public class Forkadai01 {
+
+	public static void main(String[] args) {
+
+		for(int n = 1 ; n <= 9 ; n++) {									
+			for(int b = 2 ; b <=b+2 ; b++) {
+				System.out.printf("%d*%d=%d", a,n,a*n);
+				System.out.print("\t");					
+			}	System.out.println();	
+			}
+		}
+		
+	}
+
+}

@@ -1,0 +1,42 @@
+package dowhileex;
+
+/*
+ *  -50에서 1까지의 수를 출력하는 프로그램을 작성하라
+ *  이때, 한 줄에는 5개의 수만을 출력하고, 수들 사이의 탭 간격만큼 띄어라.
+ */
+
+public class WhileEx02 {
+	public static void main(String[] args) {
+		
+		int i = -50; //초기값
+		
+		/* 첫번째 방법 while문
+		while(i<=1) {
+			System.out.printf("%d\t",i);
+			i++;
+			if(i % 5 ==0)
+				System.out.println();  //줄바꿈
+		}*/
+		
+		
+		/*두번째 방법 dowhile문
+		  do {
+			System.out.printf("%d\t",i);
+			i++;
+			if(i % 5 ==0)
+				System.out.println();  //줄바꿈
+		}while(i <=1 );
+		*/
+		
+		
+		//세번째 방법 for문
+		for(;i<=1;) {
+			System.out.printf("%d\t",i);
+			i++;
+			if(i % 5 ==0)
+				System.out.println();  //줄바꿈
+		}
+		
+	}
+
+}

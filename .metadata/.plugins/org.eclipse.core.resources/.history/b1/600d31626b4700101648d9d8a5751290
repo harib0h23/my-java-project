@@ -1,0 +1,18 @@
+package com.functionex;
+
+/*
+ *  문]
+ *      계산기 프로그램에서 +, -, *, /, % 등의 연산을 메소드를 이용하여 프로그램을 구현하시오.
+ *      
+ *      plus(+), minus(-), multi(*), div(/), per(%)
+ *      disp(출력)
+ * 
+ *
+ * 
+ */
+
+
+
+public class FuncExam02 {
+
+}

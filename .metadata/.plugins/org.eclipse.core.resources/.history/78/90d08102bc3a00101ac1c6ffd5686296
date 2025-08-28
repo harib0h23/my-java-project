@@ -1,0 +1,21 @@
+package rensyu;
+
+public class ForRen04 {
+
+	public static void main(String[] args) {
+
+		
+		for(int a=1 ; a<=5 ; a++) {
+			if(a>=3 && a<6) {
+				System.out.print("*");
+			}else if(a<3 && a>=6)
+				System.out.print(" ");
+		}
+		
+		
+		
+		
+		
+	}
+
+}
